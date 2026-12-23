@@ -1,0 +1,90 @@
+FLIGHT FPC|A03_M0.6550_CS14397.000#R0
+config_uid,original_flight_label,is_fuel_event_representative,fitted_turn_parameters,note,arrival_id,target_Mach,climb_start_text
+FPC|A03_M0.6550_CS14397.000,returned index 0; representative R0,1,"{""anchor"": 0, ""first_turn_offset_deg"": -7.644167954323528, ""position_at_2041_deg"": [-6.523157982090917, 93.30835135987769], ""search_start"": [0, 5], ""second_turn_offset_deg"": -12.63929090342292, ""second_turn_start_s"": 5589.04114701069, ""witness_type"": ""CONVERGED_ROOT""}","{""extension_class"": ""FUEL_EVENT_COMPATIBLE_WITH_FAMILY"", ""fuel_at_0011_kg"": 727.0739414625712}",LVL_M0.67_C312_T0840_C165__M0.67_C189.95,0.655,14397.0
+
+States along the flight (handshake epochs and fuel exhaustion; nothing between them is stored):
+sample_kind,epoch_utc,elapsed_s,latitude_deg,longitude_deg,height_m,ground_speed_mps,ground_track_deg,vertical_speed_mps,realised_Mach,commanded_Mach,remaining_fuel_kg,total_mass_kg,total_mass_origin
+arrival_state,2014-03-07T19:41:03Z,0.0,0.48835811073275986,93.70444378630218,8228.430949134754,217.02630078294135,189.9499999999999,-0.0027526209341891305,,,26817.584330782844,201186.58433078285,ALGEBRAIC_DERIVATION (fixed non-fuel mass + recorded fuel)
+powered_flight_state_at_handshake_epoch,2014-03-07T20:41:05Z,3602.0,-6.523157982090917,93.30835135987769,8220.967840946465,211.4990938520856,182.29935031285856,0.0010349694675822073,,,20789.764925107,195158.764925107,ALGEBRAIC_DERIVATION (fixed non-fuel mass + recorded fuel)
+powered_flight_state_at_handshake_epoch,2014-03-07T21:41:27Z,7224.0,-13.377401941975284,93.6676427056017,8227.5739944799,209.1206982062269,169.38356034280704,0.009020371217034966,,,14878.249636596913,189247.2496365969,ALGEBRAIC_DERIVATION (fixed non-fuel mass + recorded fuel)
+powered_flight_state_at_handshake_epoch,2014-03-08T00:11:00Z,16197.0,-29.968688277403693,97.19450423132149,8865.220504273413,206.32293679101406,168.05810110754933,-0.035224356994159,,,727.0739414625712,175096.07394146256,ALGEBRAIC_DERIVATION (fixed non-fuel mass + recorded fuel)
+fuel_exhaustion_event_state,2014-03-08T00:19:19.199826477+00:00,16696.1998264772,-30.872358516172973,97.4161065175155,8848.443283428047,204.37411446581288,167.94525567968506,-0.033809035114240174,0.6549995001385484,0.655,6.80388555,174375.80388555,RECORDED
+
+Interval-average fuel burn (fuel difference / elapsed time; not instantaneous):
+from_epoch_utc,to_epoch_utc,interval_s,fuel_used_kg,interval_average_fuel_burn_kg_h
+2014-03-07T19:41:03Z,2014-03-07T20:41:05Z,3602.0,6027.819405675844,6024.472476522221
+2014-03-07T20:41:05Z,2014-03-07T21:41:27Z,3622.0,5911.515288510087,5875.608790346856
+2014-03-07T21:41:27Z,2014-03-08T00:11:00Z,8973.0,14151.175695134341,5677.502786412975
+2014-03-08T00:11:00Z,2014-03-08T00:19:19.199826477+00:00,499.199826477201,720.2700559125711,5194.25701644085
+
+Satellite quantities at permitted epochs:
+epoch_utc,observable,quantity,value,unit,role
+2014-03-07T19:41:03Z,BFO,predicted,110.51052728163447,Hz,diagnostic (frequency not used in the timing fit)
+2014-03-07T19:41:03Z,BFO,residual_centred,0.6694727183655333,Hz,diagnostic (frequency not used in the timing fit)
+2014-03-07T19:41:03Z,BTO,predicted,11500.132239586499,microseconds,diagnostic (arrival epoch)
+2014-03-07T20:41:05Z,BFO,predicted,146.36554682379952,Hz,diagnostic (frequency not used in the timing fit)
+2014-03-07T20:41:05Z,BFO,residual_centred,-5.18554682379952,Hz,diagnostic (frequency not used in the timing fit)
+2014-03-07T20:41:05Z,BTO,predicted,11739.912632478809,microseconds,fitted
+2014-03-07T20:41:05Z,BTO,residual,0.0873675211914815,microseconds,fitted
+2014-03-07T21:41:27Z,BFO,predicted,171.93920803710841,Hz,diagnostic (frequency not used in the timing fit)
+2014-03-07T21:41:27Z,BFO,residual_centred,-3.7592080371084147,Hz,diagnostic (frequency not used in the timing fit)
+2014-03-07T21:41:27Z,BTO,predicted,12780.000049288443,microseconds,fitted
+2014-03-07T21:41:27Z,BTO,residual,-4.928844282403588e-05,microseconds,fitted
+2014-03-08T00:11:00Z,BFO,predicted,247.46254506628892,Hz,diagnostic (frequency not used in the timing fit)
+2014-03-08T00:11:00Z,BFO,residual_centred,4.717454933711075,Hz,diagnostic (frequency not used in the timing fit)
+2014-03-08T00:11:00Z,BTO,predicted,18040.00005298818,microseconds,fitted
+2014-03-08T00:11:00Z,BTO,residual,-5.2988179959356785e-05,microseconds,fitted
+
+Fuel exhaustion and equivalence:
+event_type,epoch_utc,minus_0019_29_s,fuel_class,representative_flight_uid
+FUEL_EXHAUSTION,2014-03-08T00:19:19.199826477+00:00,-9.800173522799014,FUEL_EVENT_COMPATIBLE_WITH_FAMILY,FPC|A03_M0.6550_CS14397.000#R0
+
+Terminal responses of this flight:
+normalized_outcome,responses,earliest_onset_s,latest_onset_s
+COMPLETE_RESPONSE_MEASUREMENT_VIOLATION,30,-6.0,8.0
+COMPUTED_COMPATIBLE_RESPONSE,6,-9.0,-7.0
+
+Numerical check of the POWERED FLIGHT (halved, then quartered, step). A verified powered flight does not by itself verify each terminal response attached to it:
+step_s,powered_ok,powered_and_all_checked_responses_ok,d_pos_m,d_fuel_kg,d_event_s,witness_outcome
+7.5,1,1,6.7889457028884355,0.047928471489967706,0.03343247023440199,VERIFIED_AT_HALF_STEP
+
+Source records of this flight:
+part,record_locator,path,commit_sha,sha256
+fitted flight record (returned[0]),line 13 of the decompressed file,reports/diagnostic/POST1941_FULL_POPULATION_CAMPAIGN/checkpoint/cells_w1_L0_wave01.jsonl.gz,31b6b16ef4ddcc8cad153b56ae2e380f838046dd,424f3e297de5d9fade480a08549486eef763aace4e980bffc7fd4a8d7b283f29
+extension record (flights[index=0]),line 12 of the decompressed file,reports/diagnostic/POST1941_FULL_POPULATION_CAMPAIGN/checkpoint/term_w1_L0_wave01.jsonl.gz,31b6b16ef4ddcc8cad153b56ae2e380f838046dd,0d36e35e37667add3cc98fe2eb4f40b5ec9934c1288a1cf5bc9e65792883524e
+
+====================================================================================================
+TERMINAL RESPONSE FPC|A03_M0.6550_CS14397.000#R0|-60|O-9
+The commanded Mach of the powered flight and the realised Mach below describe different phases: after fuel exhaustion the aircraft is unpowered and descending, and its Mach is an outcome, not a command.
+original_key,terminal_bank_command_deg_signed,onset_s_relative_to_logon,status_original,stop_original,compatible_under_at_least_one_treatment,normalized_outcome,commanded_Mach_of_powered_flight
+A03_M0.6550_CS14397.000#R0|-60|O-9,-60.0,-9.0,REACHED_0019_37,"{""elapsed_s"": null, ""event"": null, ""limit_type"": null}",1,COMPUTED_COMPATIBLE_RESPONSE,0.655
+
+The four terminal treatments, separately:
+treatment,feasible
+envelope_frozen_equations__no_warmup_feasible,0
+envelope_frozen_equations__warmup_feasible,1
+envelope_historical_offset__no_warmup_feasible,0
+envelope_historical_offset__warmup_feasible,1
+
+States at the two final transmissions (recorded):
+epoch_utc,latitude_deg,longitude_deg,height_m,height_above_surface_m,ground_speed_mps,ground_track_deg,vertical_speed_mps,v_east_mps,v_north_mps,v_up_mps,true_airspeed_mps,calibrated_airspeed_mps,realised_Mach_unpowered_descent,mach_max,bank_deg,air_path_angle_deg,lift_coefficient,cl_max,buffet_margin,lift_N,drag_N,drag_coefficient,load_factor,total_mass_kg,APU_reserve_kg,pressure_Pa,temperature_K,weather_coverage,along_arc_km,offset_from_arc_km,value_origin
+2014-03-08T00:19:29Z,-30.889754697187133,97.4212311827016,8773.955021782778,8808.192384177637,204.64236021197488,161.01133288321338,-28.847299763402557,66.58676203890032,-193.50632732368868,-28.847299763402557,203.04871133236207,132.14118159815135,0.6526549637420725,0.89,-58.317400891072126,-8.167694253662393,0.20524586796220073,0.6481151281407803,0.45331881320070305,877300.3252754743,62199.61342829473,0.0145517028515806,0.5151084246979291,174375.64223886147,6.642238861468451,33518.776968576065,240.85052508270638,ERA5_PRESSURE_LEVEL_INTERPOLATION,-311.64594774330556,2.382944875097127,RECORDED
+2014-03-08T00:19:37Z,-30.90340551420594,97.42826873750056,8314.906020864844,8349.163191809921,211.59148605454556,150.80452965041994,-85.28369360048721,103.21234782715047,-184.71103980752818,-85.28369360048721,221.4747936615349,148.36276453647463,0.7065598084650204,0.89,-59.99999999999999,-22.648196687201143,0.19965551358190733,0.6432952566965272,0.4596362727634812,1066995.608659432,76041.84047034594,0.01422889896603716,0.6263980696632835,174375.51028471746,6.510284717468451,35759.933697171975,244.49228830874168,ERA5_PRESSURE_LEVEL_INTERPOLATION,-310.8825182233634,3.8563486540005716,RECORDED
+
+Satellite quantities of this response:
+epoch_utc,observable,quantity,value,unit,convention
+2014-03-08T00:19:29Z,BFO,predicted,152.4770969793234,Hz,model prediction
+2014-03-08T00:19:29Z,BFO,residual,29.52290302067661,Hz,raw residual as recorded by the terminal module
+2014-03-08T00:19:29Z,BTO,predicted,18400.755088428385,microseconds,model prediction
+2014-03-08T00:19:29Z,BTO,residual,-0.7550884283846244,microseconds,observed minus predicted
+2014-03-08T00:19:37Z,BFO,predicted,-41.77555863704931,Hz,model prediction
+2014-03-08T00:19:37Z,BFO,residual,39.77555863704931,Hz,raw residual as recorded by the terminal module
+2014-03-08T00:19:37Z,BTO,predicted,18409.426254187536,microseconds,model prediction
+
+Numerical check of THIS response (terminal propagation repeated from the tighter fuel-exhaustion state):
+step_s,role,d_pos_m,d_vel_mps,d_bfo_hz,d_bto_us,compatible_nominal,compatible_check,status_same,stop_same,ok
+7.5,selected,0.25294064363323054,0.01737487417636295,0.039766557924053814,0.00013795011909678578,1,1,1,1,1
+
+Source record of this response:
+part,record_locator,path,commit_sha,sha256
+terminal response record,line 139 of the decompressed file,reports/diagnostic/POST1941_FULL_POPULATION_CAMPAIGN/checkpoint/onset_w1_L0_wave01.jsonl.gz,31b6b16ef4ddcc8cad153b56ae2e380f838046dd,855d4e32a366f2b2bb01e3199a63409cefb7ac0e4b42facf6a2433406adab262

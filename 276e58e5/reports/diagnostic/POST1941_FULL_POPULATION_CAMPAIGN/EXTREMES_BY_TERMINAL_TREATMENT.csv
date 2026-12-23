@@ -1,0 +1,6 @@
+# Derived from NEW_COMPATIBLE_POSITIONS.csv (00:19:37 states) and NUMERICAL_CHECKS.json; no flight recomputed. Separation is great-circle distance between the two states, not an arc length. Extremes are of the 12 November set only.
+terminal_treatment,compatible_responses,northernmost_response,north_lat,north_lon,north_half_step_position_change_m,southernmost_response,south_lat,south_lon,south_half_step_position_change_m,great_circle_separation_km
+frozen equations with warm-up,337,A03_M0.6550_CS14397.000#R0|-60|O-9,-30.903406,97.428269,0.253,A02_M0.7100_CS00000.000#R0|+60|O-7,-34.063375,93.965952,0.939,478.40
+frozen equations without warm-up,95,A03_M0.6550_CS14397.000#R0|-60|O-8,-30.903472,97.427644,0.255,A02_M0.7100_CS00000.000#R0|+60|O-6,-34.063409,93.966514,0.939,478.32
+historical offset with warm-up,335,A03_M0.6550_CS14397.000#R0|-60|O-9,-30.903406,97.428269,0.253,A02_M0.7100_CS00000.000#R0|+60|O-7,-34.063375,93.965952,0.939,478.40
+historical offset without warm-up,92,A03_M0.6550_CS14397.000#R0|-60|O-8,-30.903472,97.427644,0.255,A02_M0.7100_CS00000.000#R0|+60|O-7,-34.063375,93.965952,0.939,478.35

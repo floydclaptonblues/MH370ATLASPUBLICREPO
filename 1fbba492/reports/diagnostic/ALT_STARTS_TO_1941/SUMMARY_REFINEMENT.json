@@ -1,0 +1,260 @@
+{
+ "prefix_audit": "PASS (analyze.py, 751 refinement records audited)",
+ "brackets": 158,
+ "timing_matched": 158,
+ "matched_and_frequency_within_7Hz": 108,
+ "refinement_histories_flown": 751,
+ "not_matched": [],
+ "by_speed_choice": {
+  "0.75": {
+   "brackets": 54,
+   "parents": 54,
+   "timing_matched": 54,
+   "frequency_within_7Hz_among_matched": 54,
+   "course_deg": [
+    186.938,
+    191.719
+   ],
+   "frequency_residual_centred_Hz": [
+    4.888,
+    5.733
+   ],
+   "latitude_1941": [
+    -1.312,
+    -0.933
+   ],
+   "longitude_1941": [
+    93.575,
+    93.619
+   ],
+   "fuel_kg_1941": [
+    25976.291,
+    26630.003
+   ],
+   "pressure_altitude_ft": [
+    25661,
+    29987
+   ],
+   "refinement_histories_flown": 266
+  },
+  "0.84": {
+   "brackets": 50,
+   "parents": 50,
+   "timing_matched": 50,
+   "frequency_within_7Hz_among_matched": 0,
+   "course_deg": [
+    188.594,
+    191.125
+   ],
+   "frequency_residual_centred_Hz": [
+    9.97,
+    10.946
+   ],
+   "latitude_1941": [
+    -2.168,
+    -1.78
+   ],
+   "longitude_1941": [
+    93.479,
+    93.534
+   ],
+   "fuel_kg_1941": [
+    24641.64,
+    25135.632
+   ],
+   "pressure_altitude_ft": [
+    25661,
+    27830
+   ],
+   "refinement_histories_flown": 236
+  },
+  "OWN": {
+   "brackets": 54,
+   "parents": 54,
+   "timing_matched": 54,
+   "frequency_within_7Hz_among_matched": 54,
+   "course_deg": [
+    186.875,
+    192.562
+   ],
+   "frequency_residual_centred_Hz": [
+    0.193,
+    6.599
+   ],
+   "latitude_1941": [
+    -1.387,
+    -0.136
+   ],
+   "longitude_1941": [
+    93.588,
+    93.681
+   ],
+   "fuel_kg_1941": [
+    26291.586,
+    27042.998
+   ],
+   "pressure_altitude_ft": [
+    25661,
+    29987
+   ],
+   "refinement_histories_flown": 249
+  }
+ },
+ "by_parent_own_Mach_and_speed": {
+  "own Mach 0.67 / 0.75": {
+   "brackets": 50,
+   "parents": 50,
+   "timing_matched": 50,
+   "frequency_within_7Hz_among_matched": 50,
+   "course_deg": [
+    188.875,
+    191.719
+   ],
+   "frequency_residual_centred_Hz": [
+    4.888,
+    5.733
+   ],
+   "latitude_1941": [
+    -1.312,
+    -0.933
+   ],
+   "longitude_1941": [
+    93.575,
+    93.619
+   ],
+   "fuel_kg_1941": [
+    25976.291,
+    26328.55
+   ],
+   "pressure_altitude_ft": [
+    25661,
+    27830
+   ],
+   "refinement_histories_flown": 249
+  },
+  "own Mach 0.67 / 0.84": {
+   "brackets": 50,
+   "parents": 50,
+   "timing_matched": 50,
+   "frequency_within_7Hz_among_matched": 0,
+   "course_deg": [
+    188.594,
+    191.125
+   ],
+   "frequency_residual_centred_Hz": [
+    9.97,
+    10.946
+   ],
+   "latitude_1941": [
+    -2.168,
+    -1.78
+   ],
+   "longitude_1941": [
+    93.479,
+    93.534
+   ],
+   "fuel_kg_1941": [
+    24641.64,
+    25135.632
+   ],
+   "pressure_altitude_ft": [
+    25661,
+    27830
+   ],
+   "refinement_histories_flown": 236
+  },
+  "own Mach 0.67 / OWN": {
+   "brackets": 50,
+   "parents": 50,
+   "timing_matched": 50,
+   "frequency_within_7Hz_among_matched": 50,
+   "course_deg": [
+    189.375,
+    192.562
+   ],
+   "frequency_residual_centred_Hz": [
+    0.193,
+    0.994
+   ],
+   "latitude_1941": [
+    -0.51,
+    -0.136
+   ],
+   "longitude_1941": [
+    93.646,
+    93.681
+   ],
+   "fuel_kg_1941": [
+    26809.68,
+    27042.998
+   ],
+   "pressure_altitude_ft": [
+    25661,
+    27830
+   ],
+   "refinement_histories_flown": 234
+  },
+  "own Mach 0.78 / 0.75": {
+   "brackets": 4,
+   "parents": 4,
+   "timing_matched": 4,
+   "frequency_within_7Hz_among_matched": 4,
+   "course_deg": [
+    186.938,
+    187.062
+   ],
+   "frequency_residual_centred_Hz": [
+    4.963,
+    4.971
+   ],
+   "latitude_1941": [
+    -1.093,
+    -1.067
+   ],
+   "longitude_1941": [
+    93.615,
+    93.619
+   ],
+   "fuel_kg_1941": [
+    26597.061,
+    26630.003
+   ],
+   "pressure_altitude_ft": [
+    29987,
+    29987
+   ],
+   "refinement_histories_flown": 17
+  },
+  "own Mach 0.78 / OWN": {
+   "brackets": 4,
+   "parents": 4,
+   "timing_matched": 4,
+   "frequency_within_7Hz_among_matched": 4,
+   "course_deg": [
+    186.875,
+    187.0
+   ],
+   "frequency_residual_centred_Hz": [
+    6.593,
+    6.599
+   ],
+   "latitude_1941": [
+    -1.387,
+    -1.36
+   ],
+   "longitude_1941": [
+    93.588,
+    93.59
+   ],
+   "fuel_kg_1941": [
+    26291.586,
+    26324.517
+   ],
+   "pressure_altitude_ft": [
+    29987,
+    29987
+   ],
+   "refinement_histories_flown": 15
+  }
+ }
+}

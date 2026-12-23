@@ -1,0 +1,327 @@
+MH370 — COMPLETE 22-ARRIVAL SPEED AND CLIMB CAMPAIGN
+Consolidated execution directive — 11 November 2026
+Version 1.0 — self-contained; replaces the earlier campaign directive and its amendments
+
+EXECUTION ORDER
+
+Claude: this document is the complete campaign specification. No earlier chat message is required. Implement it, freeze the method and manifests, run the reproduction gates, and begin production. Continue ordinary checkpointed batches without requesting permission after each batch. The objective is all 5,750 declared base cells, their prescribed refinement, and their applicable final-transmission responses.
+
+This directive selects your current two-worker environment as the starting environment. Do not delay the first batch while searching for a replacement machine. No paid infrastructure, new account, migration to Ryan's computer, or live publication is included. A recoverable scientific campaign is required; uninterrupted operation after a session ends is not promised.
+
+1. SOURCE, BRANCH AND PRESERVED EVIDENCE
+
+Repository: floydclaptonblues/MH370-Ocean-GLORYS-Data
+Working branch: claude/post1941-full-population-campaign
+Start from: 8a9c035eda136f28b045cad1b1ded054f11b4c32
+
+Scientific parent: d8b576303be4217648af82eeff0f8b17aa0e12c3
+Original speed/climb sample: 033ada8830f05388eef68f42d743efd0aed5cd2b
+
+Work under reports/diagnostic/POST1941_FULL_POPULATION_CAMPAIGN/.
+Preserve the earlier records and raw evidence. Use the existing draft manifest, floor review and available code; this is a continuation, not a restart of the previous experiments.
+
+Relevant pinned implementations:
+- POST1941_SPEED_CLIMB_ENVELOPE/env_fit.py
+- POST1941_SPEED_CLIMB_ENVELOPE/env_onset.py
+- POST_1941_TURN_0011/turn_runner.py
+- POST_2041_SECOND_TURN_0011/second_turn_runner.py
+- POST_1941_CONTINUATION_2041/continuation_runner.py
+- POST1941_ENVELOPE_BOUNDARY_VALIDATION/ for corrected geometry and completed checks.
+These paths are relative to reports/diagnostic/.
+
+Verify that the branch still contains the stated starting commit. Preserve unrelated later work if present. Pin every reused module, forcing/performance input, observation-role definition and numerical setting in the campaign provenance. Routine implementation choices that do not change this scientific contract may be made and documented without another user decision.
+
+2. POPULATION AND EXACT BASE GRID
+
+Freeze all 22 distinct incoming states in POST1941_SPEED_CLIMB_ENVELOPE/INCOMING_POPULATION.csv, retaining each state's parent history, position, direction, pressure, Mach, mass and fuel. Do not substitute one history for another or silently discard an upstream state.
+
+Use these 23 target Mach values:
+0.65, 0.655, 0.66, 0.67, 0.68, 0.69, 0.70, 0.71, 0.72,
+0.73, 0.74, 0.75, 0.76, 0.77, 0.78, 0.79, 0.80, 0.81,
+0.82, 0.83, 0.84, 0.85, 0.86.
+
+Retain the existing speed construction: the arrival's own Mach changes linearly to the target by 20:41:00 UTC, then remains at that target.
+
+For each of the 12 lower arrivals, include 20 climb configurations:
+- Start at 19:41:03 UTC.
+- The 17 starts at 15-minute intervals from 19:56:00 through 23:56:00 UTC.
+- The exact latest start calculated from the existing climb-duration function so the climb finishes at 00:11:00 UTC.
+- No climb: retain the arrival pressure throughout the powered schedule.
+
+For a climb, retain target pressure 331.6552741677502 hPa, the existing quintic pressure transition, and the duration corresponding to 300 ft/min in the existing implementation. Preserve exact duration/start precision; do not round the latest start to an integer second. For the ten arrivals already at cruise pressure, include one no-climb option per target, with no artificial climb-time duplicates.
+
+Required base counts:
+- 12 lower arrivals x 23 targets x 20 configurations = 5,520 cells.
+- 10 arrivals at cruise pressure x 23 targets = 230 cells.
+- Total = 5,750 unique cells.
+- At target Mach 0.65 = 250 cells.
+- At targets 0.655 and above = 5,500 cells.
+- The prepared northern six-cell manifest is included in these counts.
+
+Verify actual membership, uniqueness and the Cartesian construction, not only the arithmetic. Resolve any duplicate exact reference configuration by an alias rather than counting it twice. Preserve previous off-grid results as separately identified references; do not force them into the new count.
+
+Times from 19:41 through 23:56 are on 7 March 2014 UTC. The 00:11 and 00:19 epochs are on 8 March 2014 UTC. Use t=0 at 19:41:03. Thus 20:41:05 is t=3,602 s, 21:41:27 is t=7,224 s, 00:11:00 is t=16,197 s, and the final epochs are t=16,706 and 16,714 s.
+
+3. MACH FLOOR AND OTHER MODEL RULES: DECISION MADE
+
+Execute ALL 5,750 cells under the unchanged strict realised-Mach acceptance rule, policy version 1. The 250 Mach 0.65 cells are no longer awaiting a policy decision.
+
+Retain realised air-relative Mach >= 0.65 at every checked integration stage. No epsilon, snapping, replacement with a commanded-Mach test, lower floor, or sustained target below 0.65 is introduced.
+
+If only MACH_FLOOR fails, classify the attempt as a supplemental-policy stop. It is not an aircraft-performance exclusion. Do not predetermine that every Mach 0.65 cell fails; give each the prescribed search, with legitimate exact-prefix reuse allowed.
+
+The floor review found no recorded aircraft-performance basis for 0.65. The lower physical boundary therefore remains unresolved even if every cell in this policy-v1 grid is processed. Any later lower-speed regime requires a separately frozen domain extension; it does not delay this campaign.
+
+Keep fuel-flow multiplier 1.000, the existing native aerodynamic/performance checks, weather treatment, mass conventions, bank/crab conditions and guidance construction unchanged. Retain raw realised Mach, commanded Mach, native validity, supplemental validity, failed flags and minimum margins separately.
+
+4. OBSERVATIONS AND TERMINAL FAMILY
+
+Preserve OBSERVATION_ROLES.csv from the scientific source:
+- Inherited early and 19:41 conditions retain their source roles and recorded margins.
+- Fit BTO at 20:41:05, 21:41:27 and 00:11:00.
+- Each of these fitted timing residuals must be within 43 microseconds for measurement acceptance.
+- The final frequency pair is tested with the existing four calibration/warm-up compatibility flags and their unchanged 7 Hz bounds/envelope logic.
+- Intermediate BFO and the 00:19:29 BTO retain their diagnostic roles.
+- The 00:19:37 BTO retains its existing excluded role.
+
+Keep the observed 22:41 BTO/BFO sealed. Do not read earlier 22:41 residual products or use them to choose seeds, order work, refine the grid, rank solutions or interpret outcomes. Save predictions for later frozen validation. Retain the observation-access guard and an auditable record of zero prohibited access.
+
+Fuel-event time is an output. Retain the engine-fuel event at aggregate fuel reaching the existing 6.80388555 kg APU reserve. Do not impose an exhaustion-to-log-on time window.
+
+The powered-through-00:11 and fuel-triggered terminal constructions are unchanged. Early fuel exhaustion and fuel remaining after the final transmissions are distinct outcomes outside that construction; they are not universal exclusions of the incoming flight.
+
+No new glides, impacts, alternative terminal scenarios or fuel multipliers are added to this campaign.
+
+5. EXACT FINITE TURN SEARCH
+
+This is a systematic finite search for each speed/climb cell, not a proof about every continuous turn trajectory. A failed starting guess never disposes of the other required starts.
+
+Both turns retain their existing 300-second quintic construction and destination/guidance definitions. First turn: start at t=300 s, end at t=600 s. Its offset d1 is in [-20,0] degrees. Second turn: start t2 in [4500,6300] s and offset d2 in [-16,0] degrees.
+
+A. First-turn search
+
+Evaluate d1 = -20, -15, -10, -5, 0 degrees, plus the arrival's exact retained source d1 when distinct. Propagate only to the existing first-stage horizon t=3630 s, recording the 20:41:05 residual and support status.
+
+Sort supported samples by d1. For every adjacent pair with opposite residual signs and no known unsupported sample between them, bisect the bracket. Allow at most 16 new first-stage evaluations per bracket. Preferred numerical target: absolute timing residual <=0.1 microsecond. If a midpoint is unsupported, retain that outcome and break that bracket; do not interpolate a residual across undefined support.
+
+Construct first-turn anchors from:
+- The best supported sample in each processed root bracket.
+- Any fixed coarse/source sample already within 1 microsecond.
+- If none of those qualifies within the 43-microsecond acceptance bound, the supported sampled offset with smallest absolute residual, provided it does meet 43 microseconds.
+
+Discard no evidence. Filter every proposed first-turn anchor by support and |r20:41| <=43 microseconds before carrying it onward. An anchor that meets 43 microseconds is eligible even if it misses the tighter numerical target. If none meets 43 microseconds, record the completed bounded-search outcome and the actual failed criteria; do not claim an exhaustive physical exclusion.
+
+Merge duplicate anchor proposals only at the same d1 or within 0.0001 degree with the same numerical-root bracket; choose the smaller absolute residual, then the more negative d1 as tie-break. Preserve aliases and raw evaluations. Use at most 96 short first-stage evaluations per cell; retain the unprocessed brackets if this ceiling binds.
+
+B. Second-turn grid for every retained first-turn anchor
+
+Evaluate:
+t2 = 4500, 5400, 6300 seconds
+d2 = -16, -12, -8, -4, 0 degrees.
+
+There are 13 distinct flight evaluations per first-turn anchor: the three d2=0 nodes are one identical no-second-turn history. Evaluate the canonical zero-turn history once and record the other nodes as exact aliases. Do not substitute -0.000001 degree for zero.
+
+Propagate each trial through 00:11 where its model/policy support and fuel permit. Record all three fitted timing residuals. Retain every fully evaluated in-band trial in the fitting evidence even if it is not a tightly converged root.
+
+Evaluate the grids for all first-turn anchors before spending the remaining cell allowance on local refinements.
+
+C. Deterministic local-search seeds
+
+Split each second-turn grid rectangle along its lower-left to upper-right diagonal in (t2,d2). Order rectangles by increasing t2, then increasing d2, and their two triangles in a fixed documented order.
+
+For a triangle whose three residual vectors (21:41,00:11) exist, use the affine residual map. If its residual triangle contains the origin, use the corresponding barycentric point as a seed. Record singular or unsupported triangles instead of inventing residuals.
+
+Additional seeds:
+- Exact retained source second-turn parameters.
+- Up to two previously completed same-arrival neighbors from earlier manifest order, using normalized distance |delta Mach|/0.01 + |delta climb start|/900. Compare no-climb only with no-climb. Tie-break by cell ID. These are optional additions when such neighbors exist; they never replace the fixed grid.
+- Domain centre (5400 s,-8 degrees).
+- The three supported grid nodes with smallest max(|r21:41|,|r00:11|), ties by t2 then d2.
+
+Seed priority: triangle seeds, source seed, eligible neighbor seeds, domain centre, ranked grid seeds. Deduplicate seed coordinates within 0.01 s and 0.00001 degree. Run at most eight distinct local starts per first-turn anchor; record any excess seeds as not searched.
+
+Use bounded Newton/Broyden refinement with finite-difference steps 200 s and 1 degree, choosing the inward sign at a parameter boundary. An unsupported perturbation may be tried once in the opposite direction. If neither direction supports a derivative, end that start with the actual reason.
+
+Use a supported, residual-decreasing Newton/Broyden step, with deterministic backtracking factors 1, 1/2, 1/4, 1/8. Never evaluate outside the declared parameter domain. Count Jacobian, backtracking and recovery flights against the same allowance.
+
+Allow at most 12 full-flight evaluations per local start. Numerical target: both second-turn residuals <=1 microsecond in absolute value. A rank-deficient solve, lack of progress, unsupported start or exhausted allowance ends that start, not the entire cell. Preserve any in-band witness it produced.
+
+Across all anchors, grids and local starts, allow at most 160 full-flight SEARCH evaluations per cell. Schedule local starts round-robin across anchors so the first anchor cannot consume the whole allowance. Fuel-event extensions and terminal maps are counted separately and still charge the campaign budget.
+
+If a cell reaches its declared search limit, its finite procedure may finish with SEARCH_LIMIT_REACHED as a final unresolved scientific outcome. List precisely which brackets/starts were not completed. It is not measurement-incompatible merely because a search allowance expired.
+
+6. RETURNED FLIGHTS, DUPLICATES AND TERMINAL RESPONSES
+
+Keep every fitting evaluation and its in-band flags, but do not create a terminal family member for every intermediate Newton iterate.
+
+The prospectively defined returned set is:
+- Every distinct converged solution returned by a local start.
+- Every fully evaluated coarse second-turn grid witness satisfying all three 43-microsecond bounds.
+- One best in-band full-flight witness from each local start that did not converge, ranked by the largest absolute fitted timing residual, then sum of squared residuals, then attempt ID.
+
+A converged start contributes its final solution, not all its intermediate iterates. First-stage-only records are not complete flights. Report the counts of probes, returned flights and mapped terminal responses separately.
+
+Exact input/trajectory aliases may share work. For approximate duplicates of converged roots, polish them toward 0.01 microsecond on the second-turn residuals using at most six additional evaluations per candidate, charged within the 160-search-evaluation ceiling. Preserve a root if polishing cannot proceed.
+
+Two converged roots may share one terminal map only when they have the same arrival, speed/climb configuration and policy; their d1 and d2 each differ by <=0.00001 degree and t2 by <=0.01 s; and their powered states agree at all three fitted epochs and the fuel event within 0.1 m position, 0.001 m/s velocity, 0.01 kg mass/fuel, 0.01 s event time and 0.01 microsecond timing prediction. These are prospective numerical-equivalence criteria, not proof of exact mathematical identity. Require matching event type, support status and no contradictory boundary/acceptance flags. Record both roots, every comparison and the representative chosen by the smallest maximum absolute timing residual, then lexicographic turn parameters. Do not merge different branches solely because their endpoints are near each other. Do not approximately merge coarse-grid or fallback witnesses into roots. If equivalence cannot be established, keep separate maps.
+
+For every returned, applicable flight or documented equivalent representative:
+- Extend with the unchanged powered operator to the fuel event, using the existing 00:40 horizon where necessary.
+- Record fuel exhaustion before 00:11 separately from exhaustion after 00:19:37 or no event before 00:40.
+- For an event compatible with the present family, evaluate both existing bank directions and every onset from -60 through +8 seconds relative to 00:19:29, in one-second increments.
+- Omit onsets before the fuel event only under the unchanged family rule, recording that omission.
+- Complete all permitted members of the resulting grid, at most 138 per returned flight. There is no cap of twelve or seventeen mapped cells.
+- Save full states at 00:19:29 and 00:19:37, model-stop status, all four frequency flags, and observation-role diagnostics.
+
+A cell has a compatible terminal solution only when an evaluated returned flight has at least one compatible response. Preserve timing-compatible probes that were not selected by the declared returned-set rule as such; do not label them final-transmission-compatible.
+
+7. FINITE TRANSITION REFINEMENT
+
+Finish the base cells and their required terminal work before generating transition refinement from their outcomes. Use original base-grid lines only:
+- Mach lines: one arrival and one original climb configuration.
+- Climb-time lines: one arrival and one original base Mach value.
+- No-climb is categorical and is never interpolated with a climb start.
+
+A segment qualifies when completed endpoints differ in:
+- Existence of a compatible terminal response; or
+- The set of recorded terminal/search outcome categories; or
+- The number of distinct converged roots after the declared duplicate checks.
+
+For a qualifying segment, insert its midpoint. Apply the same full cell procedure. Bisect children that still have different endpoint signatures. Stop at Mach spacing <=0.0025 or climb-start spacing <=225 s.
+
+Do not form the Cartesian product of every added Mach and climb midpoint. Do not automatically create new refinement lines through newly inserted values. Ordinary 0.01-Mach and 900-second segments therefore require no more than two bisection levels; 0.005-Mach segments require at most one. Respect the actual earliest/latest-start gap lengths.
+
+A pending/aborted endpoint is not a measured transition. A completed search-limited endpoint may trigger refinement, but retain that the trigger was computational rather than an established physical boundary.
+
+Generate each level deterministically from a frozen snapshot, record the parent segment and trigger, deduplicate identical added cells and freeze its manifest before running that level. Never use 22:41 or a preferred geographical destination as a refinement trigger.
+
+8. ORDER, ENVIRONMENT AND RECOVERY
+
+Start in the current Claude environment with at most two numerical workers. Limit internal BLAS/OpenMP threads to one per worker. Use the existing available forcing/performance data and record their fingerprints.
+
+Phase order:
+1. Implementation, offline checks, preliminary freeze, reproduction gates.
+2. Production freeze and the entire base manifest, in Mach waves as specified below.
+3. First transition-refinement level.
+4. Second transition-refinement level.
+5. Required numerical verification, reconciliation and final report.
+
+For the base phase, use Mach waves in increasing target order. Each wave includes all 250 arrival/climb configurations at that target. Within a wave, round-robin across all 22 arrivals in the original population-file order; within an arrival use chronological climb starts, then no-climb. Complete that wave's searches, then its required terminal maps, before advancing to the next Mach. Fix each arrival's worker assignment by population-index parity. Keep its cell order serial so optional previous-cell seeds do not depend on worker races. Do not repeat a finished cell because a different worker finished earlier. Refinement levels use the same round-robin arrival order and deterministic cell-ID order.
+
+For terminal work within each wave or refinement level, process the first returned representative of every eligible cell before the second, then the third, and so on, using the same arrival/cell order. Order a cell's representatives by first-turn offset, second-turn start, then second-turn offset. Complete every required representative; this breadth-first order does not authorize truncating the list. Checkpoints can occur between any individual evaluations; finishing a cell is not required before checkpointing.
+
+Implement durable commands for gate, freeze, run-batch, resume, status and analyze, and place their exact tested invocation in RUNBOOK.md and RESUME.md. A fresh session must be able to resume from the last pushed checkpoint with one command and the pinned inputs; it must not require this chat's hidden state.
+
+Register each attempt durably before dispatch. Save its parameters, parent cell, stage, policy, unique ID and time reservation. Use atomic result writes and append-only ledgers. Reconcile interrupted attempts on restart; retry them under a new attempt ID while retaining their cost and partial evidence.
+
+Commit and push a recoverable checkpoint after each batch and at least every 30 minutes of elapsed active running, whichever comes first. Include remaining tasks, attempted/completed counts, code/input/manifest hashes, accounting and result-chunk checksums. Keep large raw logs compressed and chunked; do not add copies of forcing datasets to Git.
+
+If remote checkpointing fails, preserve local state and pause new numerical work until the checkpoint can be made durable. If the session expires, return the checkpoint SHA and exact resume command. Do not claim work will continue after termination unless an independently running worker has actually been verified.
+
+9. BUDGETS AND ENFORCEMENT
+
+Selected total campaign ceiling: 750 aggregate numerical wall-hours = 2,700,000 seconds, summed across workers. This is an authorization ceiling for work on existing compute, not a runtime guarantee or approval to purchase resources.
+
+Count disjoint outer numerical-evaluation intervals, including geometry and integration, exactly once. Include gates, failed trials, retries, fit refinement, event extensions, terminal maps and numerical checks. Record orchestration/I/O time separately; do not call this CPU time unless that is what is measured.
+
+Limits:
+- At most two simultaneous numerical workers.
+- Reproduction-gate ceiling: 3,600 aggregate numerical seconds, 200 powered evaluations and 12 terminal checks.
+- Batch ceiling: 7,200 aggregate numerical seconds, 2,000 powered evaluations and 10,000 terminal evaluations, whichever is reached first.
+- Nominal short first-stage call: 60-second hard numerical deadline.
+- Nominal full powered/event-extension call: 120-second hard deadline.
+- Tighter powered numerical-check call: 240-second hard deadline.
+- Terminal call: 30 seconds nominal, 60 seconds for a tighter check.
+- Per-cell and per-start search limits remain those in section 5.
+
+A nominal call that hits its deadline may be retried once with a doubled deadline, capped at 240 seconds powered or 60 seconds terminal. Retry only a technical timeout, not a physical or supplemental-policy stop. Retain both attempts and charge both. Further timeout is a final technical-unresolved outcome, not a physical exclusion.
+
+Before every call, a central atomic allocator must reserve its ENFORCED maximum duration and one attempt against both the current batch and total remaining budget. Two workers must not reserve the same budget. Release unused time only after actual elapsed work is charged. If a hard interruption loses its duration, charge its full reservation conservatively and mark the accounting basis.
+
+If a reservation will not fit in the batch, checkpoint and start the next batch; do not classify the queued work as failed. No fresh user decision is needed for that routine continuation.
+
+Track projected remaining cost after each batch. At 600 aggregate hours, issue a resource forecast and continue within the existing 750-hour ceiling. If the total ceiling prevents completion, stop safely with status CAMPAIGN_BUDGET_EXHAUSTED, the exact unfinished queue and a measured estimate of the additional work. Do not shrink the population, silently increase the ceiling, or call the partial campaign complete.
+
+10. GATES AND NUMERICAL VERIFICATION
+
+Before any production flight:
+- Check all manifest IDs and input membership/counts, exact no-turn aliases, policy flags and sealing logic.
+- Test checkpoint/resume, duplicate-attempt handling and atomic budget reservations with small offline/stub cases.
+- Commit/push the preliminary method, code and manifest freeze.
+- Reproduce source parameters without refining them for four source controls: a lower level-first-leg arrival, a descending-first-leg arrival, a published arrival beginning at Mach 0.67, and a published arrival beginning at Mach 0.75. Select their exact published reference histories and list IDs before running.
+- Reproduce the three existing terminal control responses.
+- Demonstrate that the new search returns at least one accepted timing fit for each of the three previously used LVL/DSC/PUB reference configurations. Existing exact evaluations may be reused with provenance.
+- Validate observation access and the supplemental-policy classification, using the completed Mach-floor diagnosis as the reference.
+
+The three reference-fit demonstrations are gate exercises, not complete production-cell searches. Each may stop when the declared search first returns an accepted timing fit and may reuse exact frozen source evaluations with provenance. Do not require all remaining anchors, grids, local starts or terminal maps for those reference cells during the gate. They count as completed production cells only after their full prescribed procedures and maps finish. The gate allowance is cumulative across retries and refreezes; refreezing does not reset it.
+
+For fixed-parameter reproduction on the unchanged runtime, require identical stored results where the existing source gate provides exact comparisons. For a verified runtime/library difference, use and report these predeclared numerical tolerances: fitted timing 0.1 microsecond, fuel at 00:11 0.5 kg, event time 0.5 s, event position 150 m and event velocity 0.1 m/s. Terminal-control comparison: position 1 m, velocity 0.01 m/s, frequency 0.01 Hz, timing 0.1 microsecond, with unchanged compatibility. Never widen a tolerance after inspecting a failure.
+
+If a gate fails or reaches its allowance, preserve the failure, correct the implementation as needed, and refreeze before production. A substantive gate failure is a real stop; it is not another representative-history scientific campaign.
+
+After gates pass, push the production freeze and start the first batch.
+
+Numerical verification set:
+- Every distinct flight/response supporting a global or per-arrival north/south/east/west extreme at 00:19:37.
+- Both endpoint witnesses of every final refined transition bracket where the claim depends on a fuel-event time, native performance margin or measurement acceptance margin. Reuse a check when the same fixed parameters recur.
+- Supported sides of boundaries where the other side was a policy stop; a policy threshold is labelled as such without manufacturing a physical exclusion.
+
+Repeat powered witnesses at half the nominal step with parameters held fixed. Use the powered tolerances above. For an accepted witness, carry the tighter event state through the already-selected boundary/extreme terminal response and its nearest tested onset neighbor on each available side. Require terminal position change <=1 m, velocity <=0.05 m/s, fitted/diagnostic timing <=0.1 microsecond, final frequencies <=0.1 Hz and unchanged compatibility.
+
+If a classification changes or a criterion fails, repeat once at quarter step. Preserve all versions. Persistent disagreement is NUMERICAL_BOUNDARY_UNRESOLVED; do not use it to close an endpoint. No retuning of the flight to rescue the check is allowed.
+
+11. GEOGRAPHY, OUTPUTS AND COMPLETION
+
+Use the corrected fixed satellite-model reference from POST1941_ENVELOPE_BOUNDARY_VALIDATION: 00:19:29 timing arc at 6,000 m and 18,400 microseconds, origin at its 33-degree-S point, spherical radius 6,371 km. State the epoch/height convention and use proper spherical distances. If new positions extend beyond the tabulated arc, extend that SAME reference rather than clipping positions or moving its origin. Report same-epoch endpoint great-circle separations separately from along-arc differences and from timing residuals.
+
+All positions remain conditional airborne states at 00:19:29 and 00:19:37. No impact claim, probability ranking or continuous occupancy of the space between sampled states is implied.
+
+Required records:
+- This directive, frozen METHOD.md, manifests and full input/code hashes.
+- MACH_FLOOR_POLICY.md, OBSERVATION_ROLES.csv and access audit.
+- Durable attempt ledgers, budget/reservation reconciliation and recovery records.
+- Per-cell outcomes, per-start/branch search outcomes, returned fits, exact/validated duplicate aliases.
+- Fuel-event states/times and first failed native/supplemental conditions.
+- Full terminal-response table and both final-epoch state tables.
+- Refinement parent/trigger records and numerical checks.
+- Corrected geometry, maps, findings, RUNBOOK.md, RESUME.md and CAMPAIGN_STATUS.md.
+
+Report primary outcome and active boundaries separately. At minimum distinguish: compatible returned flight; no compatible response in a completed applicable map; fuel before 00:11; fuel after the final transmissions; native performance/support limit; weather/domain limit; supplemental-policy stop; bounded search failure/limit; technical or numerical unresolved; and work still pending. Mixed outcomes across seeds must remain visible.
+
+A completed finite procedure may have scientific uncertainty, including search-limited cells. A cell attempted once, a cell whose required maps remain unrun, or a cell paused by the batch/global budget is not completed.
+
+Campaign execution is complete only when:
+- All 5,750 base cells have undergone their declared finite search and all applicable returned-flight maps.
+- All refinement tasks generated by section 7 have undergone the same procedure.
+- Required numerical verification and its explicitly classified outcomes are recorded.
+- No task is merely unrun, paused or missing because of a batch/session budget.
+- Counts, aliases, hashes and actual computation charges reconcile.
+- A fresh checkout regenerates the reported class counts and geographic analysis.
+
+Use separate statuses COMPLETE_UNDER_POLICY_V1, PAUSED_WITH_CHECKPOINT and CAMPAIGN_BUDGET_EXHAUSTED. Keep scientific unresolved counts visible within a completed finite campaign. Do not describe this as a proof of the complete possible-flight envelope.
+
+Do not modify the live Atlas, its preview, Ryan's signed assessment or the drift pages as part of this scientific campaign.
+
+FIRST RETURN
+
+After the gate and first production batch, return:
+1. Preliminary and production-freeze SHAs.
+2. Confirmation of 5,750 base cells, all 22 arrivals and policy v1, including the 250 Mach 0.65 cells.
+3. Gate result and costs.
+4. Attempted, fully processed and pending cells by arrival; distinct returned flights and completed terminal maps separately.
+5. Actual aggregate computation and elapsed wall time, measured throughput and a revised remaining-work estimate.
+6. Pushed checkpoint SHA and exact resume command.
+7. Whether workers are actually still running.
+
+Then continue ordinary batches while the execution session remains available. Do not stop merely to ask whether to start the next batch.
+
+SOURCE LINKS
+
+Draft manifest and status:
+https://github.com/floydclaptonblues/MH370-Ocean-GLORYS-Data/tree/8a9c035eda136f28b045cad1b1ded054f11b4c32/reports/diagnostic/POST1941_FULL_POPULATION_CAMPAIGN
+
+Completed boundary follow-up:
+https://github.com/floydclaptonblues/MH370-Ocean-GLORYS-Data/tree/d8b576303be4217648af82eeff0f8b17aa0e12c3/reports/diagnostic/POST1941_ENVELOPE_BOUNDARY_VALIDATION
+
+Original speed/climb method and observation roles:
+https://github.com/floydclaptonblues/MH370-Ocean-GLORYS-Data/tree/033ada8830f05388eef68f42d743efd0aed5cd2b/reports/diagnostic/POST1941_SPEED_CLIMB_ENVELOPE
+

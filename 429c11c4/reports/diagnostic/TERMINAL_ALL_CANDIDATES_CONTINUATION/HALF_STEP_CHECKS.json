@@ -1,0 +1,374 @@
+[
+ {
+  "key": "U_T0480_M0.67_C194_TM0.70_J1|L1.000|+60|O-13",
+  "to_mach_089": {
+   "event_nominal": [
+    "REACHED_MACH_089_CEILING",
+    null
+   ],
+   "event_half": [
+    "REACHED_MACH_089_CEILING",
+    null
+   ],
+   "event_time_diff_s": 4.431058187037706e-09,
+   "position_m": 2.9355379522656254e-06,
+   "velocity_mps": 8.404019030775476e-07,
+   "met": true
+  },
+  "from_mach_089": {
+   "event_nominal": [
+    "CL_MODEL_SUPPORT",
+    null
+   ],
+   "event_half": [
+    "CL_MODEL_SUPPORT",
+    null
+   ],
+   "event_time_diff_s": -1.860206975834444e-05,
+   "position_m": 0.005704273423041558,
+   "velocity_mps": 0.00017123354345083077,
+   "met": true
+  }
+ },
+ {
+  "key": "U_T0600_M0.67_C192_TM0.70_J1|L1.000|+60|O-13",
+  "to_mach_089": {
+   "event_nominal": [
+    "REACHED_MACH_089_CEILING",
+    null
+   ],
+   "event_half": [
+    "REACHED_MACH_089_CEILING",
+    null
+   ],
+   "event_time_diff_s": -4.681351128965616e-08,
+   "position_m": 1.5053029997636006e-05,
+   "velocity_mps": 2.0062821653893507e-06,
+   "met": true
+  },
+  "from_mach_089": {
+   "event_nominal": [
+    "CL_MODEL_SUPPORT",
+    null
+   ],
+   "event_half": [
+    "CL_MODEL_SUPPORT",
+    null
+   ],
+   "event_time_diff_s": -2.161334123229608e-06,
+   "position_m": 0.0006682481445603859,
+   "velocity_mps": 1.9237742732141587e-05,
+   "met": true
+  }
+ },
+ {
+  "key": "U_T0720_M0.67_C190_TM0.70_J1|L1.000|+60|O-13",
+  "to_mach_089": {
+   "event_nominal": [
+    "REACHED_MACH_089_CEILING",
+    null
+   ],
+   "event_half": [
+    "REACHED_MACH_089_CEILING",
+    null
+   ],
+   "event_time_diff_s": -1.1214069672860205e-07,
+   "position_m": 3.7904812500857815e-05,
+   "velocity_mps": 5.165038022084878e-06,
+   "met": true
+  },
+  "from_mach_089": {
+   "event_nominal": [
+    "CL_MODEL_SUPPORT",
+    null
+   ],
+   "event_half": [
+    "CL_MODEL_SUPPORT",
+    null
+   ],
+   "event_time_diff_s": 1.4569075574399903e-05,
+   "position_m": 0.004549097790963912,
+   "velocity_mps": 0.00013087920577142868,
+   "met": true
+  }
+ },
+ {
+  "key": "U_T0480_M0.67_C194_TM0.70_J1|L1.000|-60|O-13",
+  "to_mach_089": {
+   "event_nominal": [
+    "REACHED_MACH_089_CEILING",
+    null
+   ],
+   "event_half": [
+    "REACHED_MACH_089_CEILING",
+    null
+   ],
+   "event_time_diff_s": 8.869392331689596e-09,
+   "position_m": 7.021523258144411e-06,
+   "velocity_mps": 2.5250890324753407e-06,
+   "met": true
+  },
+  "from_mach_089": {
+   "event_nominal": [
+    "CL_MODEL_SUPPORT",
+    null
+   ],
+   "event_half": [
+    "CL_MODEL_SUPPORT",
+    null
+   ],
+   "event_time_diff_s": 3.523891791701317e-07,
+   "position_m": 0.00012153349358388389,
+   "velocity_mps": 7.05361254043321e-06,
+   "met": true
+  }
+ },
+ {
+  "key": "U_T0600_M0.67_C192_TM0.70_J1|L1.000|-60|O-13",
+  "to_mach_089": {
+   "event_nominal": [
+    "REACHED_MACH_089_CEILING",
+    null
+   ],
+   "event_half": [
+    "REACHED_MACH_089_CEILING",
+    null
+   ],
+   "event_time_diff_s": 1.5618206816725433e-07,
+   "position_m": 4.3726523641649086e-05,
+   "velocity_mps": 2.4280186004344826e-06,
+   "met": true
+  },
+  "from_mach_089": {
+   "event_nominal": [
+    "CL_MODEL_SUPPORT",
+    null
+   ],
+   "event_half": [
+    "CL_MODEL_SUPPORT",
+    null
+   ],
+   "event_time_diff_s": 1.2497621355578303e-06,
+   "position_m": 0.0004085586943945743,
+   "velocity_mps": 1.389607952512174e-05,
+   "met": true
+  }
+ },
+ {
+  "key": "U_T0720_M0.67_C190_TM0.70_J1|L1.000|-60|O-13",
+  "to_mach_089": {
+   "event_nominal": [
+    "REACHED_MACH_089_CEILING",
+    null
+   ],
+   "event_half": [
+    "REACHED_MACH_089_CEILING",
+    null
+   ],
+   "event_time_diff_s": 7.40266841603443e-07,
+   "position_m": 0.00021412920285326275,
+   "velocity_mps": 1.5357842487094477e-05,
+   "met": true
+  },
+  "from_mach_089": {
+   "event_nominal": [
+    "WEATHER_VERTICAL_DOMAIN_EXIT",
+    "BELOW_LOWEST_LEVEL"
+   ],
+   "event_half": [
+    "WEATHER_VERTICAL_DOMAIN_EXIT",
+    "BELOW_LOWEST_LEVEL"
+   ],
+   "event_time_diff_s": -6.725149432895705e-06,
+   "position_m": 0.007169588379343989,
+   "velocity_mps": 2.8342887715406623e-05,
+   "met": true
+  }
+ },
+ {
+  "key": "U_T0480_M0.67_C194_TM0.70_J1|L1.005|+60|O-14",
+  "to_mach_089": {
+   "event_nominal": [
+    "REACHED_MACH_089_CEILING",
+    null
+   ],
+   "event_half": [
+    "REACHED_MACH_089_CEILING",
+    null
+   ],
+   "event_time_diff_s": 1.2742384569719434e-07,
+   "position_m": 3.628495455510413e-05,
+   "velocity_mps": 5.031287844814818e-06,
+   "met": true
+  },
+  "from_mach_089": {
+   "event_nominal": [
+    "WEATHER_VERTICAL_DOMAIN_EXIT",
+    "BELOW_LOWEST_LEVEL"
+   ],
+   "event_half": [
+    "WEATHER_VERTICAL_DOMAIN_EXIT",
+    "BELOW_LOWEST_LEVEL"
+   ],
+   "event_time_diff_s": -6.06623143539764e-06,
+   "position_m": 0.01140724486695365,
+   "velocity_mps": 2.1217079081022496e-05,
+   "met": true
+  }
+ },
+ {
+  "key": "U_T0600_M0.67_C192_TM0.70_J1|L1.005|+60|O-14",
+  "to_mach_089": {
+   "event_nominal": [
+    "REACHED_MACH_089_CEILING",
+    null
+   ],
+   "event_half": [
+    "REACHED_MACH_089_CEILING",
+    null
+   ],
+   "event_time_diff_s": 2.672677510417998e-07,
+   "position_m": 7.270517951145995e-05,
+   "velocity_mps": 4.908198921972777e-06,
+   "met": true
+  },
+  "from_mach_089": {
+   "event_nominal": [
+    "WEATHER_VERTICAL_DOMAIN_EXIT",
+    "BELOW_LOWEST_LEVEL"
+   ],
+   "event_half": [
+    "WEATHER_VERTICAL_DOMAIN_EXIT",
+    "BELOW_LOWEST_LEVEL"
+   ],
+   "event_time_diff_s": -2.4253022274933755e-06,
+   "position_m": 0.005064884565736146,
+   "velocity_mps": 5.220312511189121e-05,
+   "met": true
+  }
+ },
+ {
+  "key": "U_T0720_M0.67_C190_TM0.70_J1|L1.005|+60|O-14",
+  "to_mach_089": {
+   "event_nominal": [
+    "REACHED_MACH_089_CEILING",
+    null
+   ],
+   "event_half": [
+    "REACHED_MACH_089_CEILING",
+    null
+   ],
+   "event_time_diff_s": -2.0407242118380964e-07,
+   "position_m": 6.103187281220116e-05,
+   "velocity_mps": 3.694966579624104e-06,
+   "met": true
+  },
+  "from_mach_089": {
+   "event_nominal": [
+    "WEATHER_VERTICAL_DOMAIN_EXIT",
+    "BELOW_LOWEST_LEVEL"
+   ],
+   "event_half": [
+    "WEATHER_VERTICAL_DOMAIN_EXIT",
+    "BELOW_LOWEST_LEVEL"
+   ],
+   "event_time_diff_s": -7.257040124386549e-06,
+   "position_m": 0.02181545548502646,
+   "velocity_mps": 0.0001441035248746357,
+   "met": true
+  }
+ },
+ {
+  "key": "U_T0480_M0.67_C194_TM0.70_J1|L1.005|-60|O-14",
+  "to_mach_089": {
+   "event_nominal": [
+    "REACHED_MACH_089_CEILING",
+    null
+   ],
+   "event_half": [
+    "REACHED_MACH_089_CEILING",
+    null
+   ],
+   "event_time_diff_s": -2.2392123355530202e-07,
+   "position_m": 7.149834523744518e-05,
+   "velocity_mps": 7.661737424384599e-06,
+   "met": true
+  },
+  "from_mach_089": {
+   "event_nominal": [
+    "WEATHER_VERTICAL_DOMAIN_EXIT",
+    "BELOW_LOWEST_LEVEL"
+   ],
+   "event_half": [
+    "WEATHER_VERTICAL_DOMAIN_EXIT",
+    "BELOW_LOWEST_LEVEL"
+   ],
+   "event_time_diff_s": -9.594132279744372e-06,
+   "position_m": 0.00847711167955626,
+   "velocity_mps": 3.247921858283124e-05,
+   "met": true
+  }
+ },
+ {
+  "key": "U_T0600_M0.67_C192_TM0.70_J1|L1.005|-60|O-14",
+  "to_mach_089": {
+   "event_nominal": [
+    "REACHED_MACH_089_CEILING",
+    null
+   ],
+   "event_half": [
+    "REACHED_MACH_089_CEILING",
+    null
+   ],
+   "event_time_diff_s": 5.006222636438906e-08,
+   "position_m": 1.595334222278106e-05,
+   "velocity_mps": 4.2173730474540713e-07,
+   "met": true
+  },
+  "from_mach_089": {
+   "event_nominal": [
+    "WEATHER_VERTICAL_DOMAIN_EXIT",
+    "BELOW_LOWEST_LEVEL"
+   ],
+   "event_half": [
+    "WEATHER_VERTICAL_DOMAIN_EXIT",
+    "BELOW_LOWEST_LEVEL"
+   ],
+   "event_time_diff_s": -9.423820301890373e-07,
+   "position_m": 0.005238375922715909,
+   "velocity_mps": 4.523921655712011e-05,
+   "met": true
+  }
+ },
+ {
+  "key": "U_T0720_M0.67_C190_TM0.70_J1|L1.005|-60|O-14",
+  "to_mach_089": {
+   "event_nominal": [
+    "REACHED_MACH_089_CEILING",
+    null
+   ],
+   "event_half": [
+    "REACHED_MACH_089_CEILING",
+    null
+   ],
+   "event_time_diff_s": -5.837646313011646e-07,
+   "position_m": 0.00018079416250105497,
+   "velocity_mps": 1.5137722395455374e-05,
+   "met": true
+  },
+  "from_mach_089": {
+   "event_nominal": [
+    "WEATHER_VERTICAL_DOMAIN_EXIT",
+    "BELOW_LOWEST_LEVEL"
+   ],
+   "event_half": [
+    "WEATHER_VERTICAL_DOMAIN_EXIT",
+    "BELOW_LOWEST_LEVEL"
+   ],
+   "event_time_diff_s": 1.4110300980973989e-06,
+   "position_m": 0.007268235002190323,
+   "velocity_mps": 5.544016484018458e-05,
+   "met": true
+  }
+ }
+]

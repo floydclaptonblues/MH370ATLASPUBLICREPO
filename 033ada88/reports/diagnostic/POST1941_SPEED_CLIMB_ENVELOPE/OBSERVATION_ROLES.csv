@@ -1,0 +1,11 @@
+epoch_and_quantity,role,convention,criterion,use_in_adaptation
+18:25:27 BTO; 18:28:06 and 18:28:15 BTO and BFO; 18:39:58 BFO,"Acceptance check, inherited",BTO: observed minus predicted; BFO: observed minus predicted plus 0.18 Hz,43 us; 7 Hz,No: fixed upstream for every arrival
+19:41:03 BTO,"Fit, inherited","observed 11,500 us minus predicted",course after 18:42:12 chosen where the residual is zero; all arrivals within 0.3 us (new) or 48 us (published brackets),No: fixed upstream
+19:41:03 BFO,Diagnostic,observed 111 Hz minus predicted plus 0.18 Hz,none applied,No
+20:41:05 BTO,Fit (first turn),"observed minus predicted, downstream model",numerical target 0.1 us; acceptance 43 us,Yes: first-turn offset
+21:41:27 BTO and 00:11:00 BTO,"Fit (second turn, jointly)",observed minus predicted,numerical target 1 us each; acceptance 43 us each,Yes: second-turn start and offset
+"20:41:05, 21:41:27, 00:11:00 BFO",Diagnostic,observed minus predicted plus 0.18 Hz,none applied; reported against the descriptive 7 Hz,No
+22:41:22 BTO and BFO,Held out (sealed),prediction saved; observed value not read,none,"No: the observed value is never loaded into fitting, screening, seeding or stopping"
+00:19:29 BFO and 00:19:37 BFO (pair),Acceptance check (terminal response),"four envelope flags: frozen-equation and historical-offset calibration, each with and without oscillator warm-up",a response is compatible when any of the four flags is satisfied; the four flags are saved individually,"No: onset time and bank sign are enumerated, not fitted"
+00:19:29 BTO,Diagnostic,"observed 18,400 us (and the alternative 18,440 us) minus predicted",none applied,No
+00:19:37 BTO,Excluded,"raw 49,660 us has no usable correction",none,No

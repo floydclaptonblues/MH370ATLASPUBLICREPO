@@ -1,0 +1,322 @@
+{
+ "extremes": {
+  "NO_WARMUP:northernmost": "A09_M0.6100_CS15297.000#R0|-60|O-7",
+  "NO_WARMUP:southernmost": "A09_M0.6250_CS13497.000#R0|+60|O-8"
+ },
+ "witnesses": [
+  {
+   "flight": "A09_M0.6100_CS15297.000#R0",
+   "extremes": [
+    "NO_WARMUP:northernmost"
+   ],
+   "responses": [
+    "A09_M0.6100_CS15297.000#R0|-60|O-7"
+   ],
+   "steps": [
+    {
+     "step_s": 7.5,
+     "bto_us": 7.269904017448425e-05,
+     "fuel_kg": 0.05387858705205417,
+     "event_s": 0.039472735650633695,
+     "pos_m": 7.816696949325057,
+     "vel_mps": 0.00027794759808296576,
+     "accepted_nominal": true,
+     "accepted_check": true,
+     "event_class_same": true,
+     "powered_ok": true,
+     "terminal": [
+      {
+       "response": "A09_M0.6100_CS15297.000#R0|-60|O-6",
+       "role": "neighbouring onset",
+       "pos_m": 0.3851760099709505,
+       "vel_mps": 0.015168784779355933,
+       "bfo_hz": 0.047624649374199635,
+       "bto_us": 0.0018820026307366788,
+       "compatible_nominal": true,
+       "compatible_check": true,
+       "flags_nominal": {
+        "envelope_frozen_equations__warmup_feasible": true,
+        "envelope_frozen_equations__no_warmup_feasible": true,
+        "envelope_historical_offset__warmup_feasible": true,
+        "envelope_historical_offset__no_warmup_feasible": true
+       },
+       "flags_check": {
+        "envelope_frozen_equations__warmup_feasible": true,
+        "envelope_frozen_equations__no_warmup_feasible": true,
+        "envelope_historical_offset__warmup_feasible": true,
+        "envelope_historical_offset__no_warmup_feasible": true
+       },
+       "status_same": true,
+       "stop_same": true,
+       "ok": true
+      },
+      {
+       "response": "A09_M0.6100_CS15297.000#R0|-60|O-7",
+       "role": "selected",
+       "pos_m": 0.3951518560102806,
+       "vel_mps": 0.014701099980070478,
+       "bfo_hz": 0.044608723986101495,
+       "bto_us": 0.0018990891985595226,
+       "compatible_nominal": true,
+       "compatible_check": true,
+       "flags_nominal": {
+        "envelope_frozen_equations__warmup_feasible": true,
+        "envelope_frozen_equations__no_warmup_feasible": true,
+        "envelope_historical_offset__warmup_feasible": true,
+        "envelope_historical_offset__no_warmup_feasible": true
+       },
+       "flags_check": {
+        "envelope_frozen_equations__warmup_feasible": true,
+        "envelope_frozen_equations__no_warmup_feasible": true,
+        "envelope_historical_offset__warmup_feasible": true,
+        "envelope_historical_offset__no_warmup_feasible": true
+       },
+       "status_same": true,
+       "stop_same": true,
+       "ok": true
+      },
+      {
+       "response": "A09_M0.6100_CS15297.000#R0|-60|O-8",
+       "role": "neighbouring onset",
+       "pos_m": 0.4068832071008182,
+       "vel_mps": 0.014284468396390445,
+       "bfo_hz": 0.041466231986099444,
+       "bto_us": 0.0019230128964409232,
+       "compatible_nominal": true,
+       "compatible_check": true,
+       "flags_nominal": {
+        "envelope_frozen_equations__warmup_feasible": true,
+        "envelope_frozen_equations__no_warmup_feasible": false,
+        "envelope_historical_offset__warmup_feasible": true,
+        "envelope_historical_offset__no_warmup_feasible": false
+       },
+       "flags_check": {
+        "envelope_frozen_equations__warmup_feasible": true,
+        "envelope_frozen_equations__no_warmup_feasible": false,
+        "envelope_historical_offset__warmup_feasible": true,
+        "envelope_historical_offset__no_warmup_feasible": false
+       },
+       "status_same": true,
+       "stop_same": true,
+       "ok": true
+      }
+     ],
+     "ok": true
+    }
+   ],
+   "outcome": "VERIFIED_AT_HALF_STEP"
+  },
+  {
+   "flight": "A09_M0.6250_CS13497.000#R0",
+   "extremes": [
+    "NO_WARMUP:southernmost"
+   ],
+   "responses": [
+    "A09_M0.6250_CS13497.000#R0|+60|O-8"
+   ],
+   "steps": [
+    {
+     "step_s": 7.5,
+     "bto_us": 0.00030440662521868944,
+     "fuel_kg": 0.2897801027834248,
+     "event_s": 0.20823723550347495,
+     "pos_m": 41.56017807629222,
+     "vel_mps": 0.001433218249304696,
+     "accepted_nominal": true,
+     "accepted_check": true,
+     "event_class_same": true,
+     "powered_ok": true,
+     "terminal": [
+      {
+       "response": "A09_M0.6250_CS13497.000#R0|+60|O-7",
+       "role": "neighbouring onset",
+       "pos_m": 4.604419335136038,
+       "vel_mps": 0.05355307139343699,
+       "bfo_hz": 0.0640278509124741,
+       "bto_us": 0.012098206265363842,
+       "compatible_nominal": true,
+       "compatible_check": true,
+       "flags_nominal": {
+        "envelope_frozen_equations__warmup_feasible": false,
+        "envelope_frozen_equations__no_warmup_feasible": true,
+        "envelope_historical_offset__warmup_feasible": false,
+        "envelope_historical_offset__no_warmup_feasible": true
+       },
+       "flags_check": {
+        "envelope_frozen_equations__warmup_feasible": false,
+        "envelope_frozen_equations__no_warmup_feasible": true,
+        "envelope_historical_offset__warmup_feasible": false,
+        "envelope_historical_offset__no_warmup_feasible": true
+       },
+       "status_same": true,
+       "stop_same": true,
+       "ok": false
+      },
+      {
+       "response": "A09_M0.6250_CS13497.000#R0|+60|O-8",
+       "role": "selected",
+       "pos_m": 4.598179176387029,
+       "vel_mps": 0.053474184966768985,
+       "bfo_hz": 0.053030736923481925,
+       "bto_us": 0.01210233912570402,
+       "compatible_nominal": true,
+       "compatible_check": true,
+       "flags_nominal": {
+        "envelope_frozen_equations__warmup_feasible": true,
+        "envelope_frozen_equations__no_warmup_feasible": true,
+        "envelope_historical_offset__warmup_feasible": true,
+        "envelope_historical_offset__no_warmup_feasible": true
+       },
+       "flags_check": {
+        "envelope_frozen_equations__warmup_feasible": true,
+        "envelope_frozen_equations__no_warmup_feasible": true,
+        "envelope_historical_offset__warmup_feasible": true,
+        "envelope_historical_offset__no_warmup_feasible": true
+       },
+       "status_same": true,
+       "stop_same": true,
+       "ok": false
+      },
+      {
+       "response": "A09_M0.6250_CS13497.000#R0|+60|O-9",
+       "role": "neighbouring onset",
+       "pos_m": 4.58934501372312,
+       "vel_mps": 0.05354801388145397,
+       "bfo_hz": 0.04205260051416815,
+       "bto_us": 0.012109685747418553,
+       "compatible_nominal": true,
+       "compatible_check": true,
+       "flags_nominal": {
+        "envelope_frozen_equations__warmup_feasible": true,
+        "envelope_frozen_equations__no_warmup_feasible": false,
+        "envelope_historical_offset__warmup_feasible": true,
+        "envelope_historical_offset__no_warmup_feasible": false
+       },
+       "flags_check": {
+        "envelope_frozen_equations__warmup_feasible": true,
+        "envelope_frozen_equations__no_warmup_feasible": false,
+        "envelope_historical_offset__warmup_feasible": true,
+        "envelope_historical_offset__no_warmup_feasible": false
+       },
+       "status_same": true,
+       "stop_same": true,
+       "ok": false
+      }
+     ],
+     "ok": false
+    },
+    {
+     "step_s": 3.75,
+     "bto_us": 0.00014603283489122987,
+     "fuel_kg": 0.2052790008235661,
+     "event_s": 0.1476100612708251,
+     "pos_m": 29.480166987117467,
+     "vel_mps": 0.0010166475458663455,
+     "accepted_nominal": true,
+     "accepted_check": true,
+     "event_class_same": true,
+     "powered_ok": true,
+     "terminal": [
+      {
+       "response": "A09_M0.6250_CS13497.000#R0|+60|O-7",
+       "role": "neighbouring onset",
+       "pos_m": 3.282354710290394,
+       "vel_mps": 0.037957360081978794,
+       "bfo_hz": 0.045075848205755165,
+       "bto_us": 0.008648370683658868,
+       "compatible_nominal": true,
+       "compatible_check": true,
+       "flags_nominal": {
+        "envelope_frozen_equations__warmup_feasible": false,
+        "envelope_frozen_equations__no_warmup_feasible": true,
+        "envelope_historical_offset__warmup_feasible": false,
+        "envelope_historical_offset__no_warmup_feasible": true
+       },
+       "flags_check": {
+        "envelope_frozen_equations__warmup_feasible": false,
+        "envelope_frozen_equations__no_warmup_feasible": true,
+        "envelope_historical_offset__warmup_feasible": false,
+        "envelope_historical_offset__no_warmup_feasible": true
+       },
+       "status_same": true,
+       "stop_same": true,
+       "ok": false
+      },
+      {
+       "response": "A09_M0.6250_CS13497.000#R0|+60|O-8",
+       "role": "selected",
+       "pos_m": 3.2779202689832485,
+       "vel_mps": 0.037904155839550244,
+       "bfo_hz": 0.03727548615005105,
+       "bto_us": 0.008651260053738952,
+       "compatible_nominal": true,
+       "compatible_check": true,
+       "flags_nominal": {
+        "envelope_frozen_equations__warmup_feasible": true,
+        "envelope_frozen_equations__no_warmup_feasible": true,
+        "envelope_historical_offset__warmup_feasible": true,
+        "envelope_historical_offset__no_warmup_feasible": true
+       },
+       "flags_check": {
+        "envelope_frozen_equations__warmup_feasible": true,
+        "envelope_frozen_equations__no_warmup_feasible": true,
+        "envelope_historical_offset__warmup_feasible": true,
+        "envelope_historical_offset__no_warmup_feasible": true
+       },
+       "status_same": true,
+       "stop_same": true,
+       "ok": false
+      },
+      {
+       "response": "A09_M0.6250_CS13497.000#R0|+60|O-9",
+       "role": "neighbouring onset",
+       "pos_m": 3.271644097241783,
+       "vel_mps": 0.03795972421230179,
+       "bfo_hz": 0.02950018139543431,
+       "bto_us": 0.008656416030135006,
+       "compatible_nominal": true,
+       "compatible_check": true,
+       "flags_nominal": {
+        "envelope_frozen_equations__warmup_feasible": true,
+        "envelope_frozen_equations__no_warmup_feasible": false,
+        "envelope_historical_offset__warmup_feasible": true,
+        "envelope_historical_offset__no_warmup_feasible": false
+       },
+       "flags_check": {
+        "envelope_frozen_equations__warmup_feasible": true,
+        "envelope_frozen_equations__no_warmup_feasible": false,
+        "envelope_historical_offset__warmup_feasible": true,
+        "envelope_historical_offset__no_warmup_feasible": false
+       },
+       "status_same": true,
+       "stop_same": true,
+       "ok": false
+      }
+     ],
+     "ok": false
+    }
+   ],
+   "outcome": "NUMERICAL_BOUNDARY_UNRESOLVED"
+  }
+ ],
+ "tolerances": {
+  "powered": {
+   "bto_us": 0.1,
+   "fuel_kg": 0.5,
+   "event_s": 0.5,
+   "pos_m": 150.0,
+   "vel_mps": 0.1
+  },
+  "terminal": {
+   "pos_m": 1.0,
+   "vel_mps": 0.05,
+   "bto_us": 0.1,
+   "bfo_hz": 0.1
+  }
+ },
+ "budget_after": {
+  "total_s": 57842.100757172935,
+  "powered": 2535,
+  "terminal": 2334
+ }
+}

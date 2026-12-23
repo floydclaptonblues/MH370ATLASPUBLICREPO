@@ -1,0 +1,96 @@
+{
+ "note": "Model minus manufacturer fuel flow, steady level flight, ISA. Relevant = 170-220 t, FL250-FL400.",
+ "long_range_cruise_all": {
+  "rows": 62,
+  "mean_percent": -1.47,
+  "median_percent": -1.44,
+  "min_percent": -5.2,
+  "max_percent": 0.01,
+  "rms_percent": 1.75
+ },
+ "long_range_cruise_relevant": {
+  "rows": 24,
+  "mean_percent": -1.15,
+  "median_percent": -1.3,
+  "min_percent": -2.37,
+  "max_percent": 0.01,
+  "rms_percent": 1.34
+ },
+ "holding_all": {
+  "rows": 79,
+  "mean_percent": -3.36,
+  "median_percent": -2.18,
+  "min_percent": -15.91,
+  "max_percent": 0.69,
+  "rms_percent": 4.95
+ },
+ "holding_relevant": {
+  "rows": 12,
+  "mean_percent": -1.25,
+  "median_percent": -1.22,
+  "min_percent": -2.76,
+  "max_percent": -0.37,
+  "rms_percent": 1.39
+ },
+ "holding_relevant_by_Mach": {
+  "0.45-0.50": {
+   "rows": 0
+  },
+  "0.50-0.55": {
+   "rows": 1,
+   "mean_percent": -0.77,
+   "median_percent": -0.77,
+   "min_percent": -0.77,
+   "max_percent": -0.77,
+   "rms_percent": 0.77
+  },
+  "0.55-0.60": {
+   "rows": 1,
+   "mean_percent": -1.22,
+   "median_percent": -1.22,
+   "min_percent": -1.22,
+   "max_percent": -1.22,
+   "rms_percent": 1.22
+  },
+  "0.60-0.65": {
+   "rows": 2,
+   "mean_percent": -1.54,
+   "median_percent": -1.5,
+   "min_percent": -1.58,
+   "max_percent": -1.5,
+   "rms_percent": 1.54
+  },
+  "0.65-0.70": {
+   "rows": 2,
+   "mean_percent": -1.06,
+   "median_percent": -0.55,
+   "min_percent": -1.57,
+   "max_percent": -0.55,
+   "rms_percent": 1.18
+  },
+  "0.70-0.75": {
+   "rows": 2,
+   "mean_percent": -1.17,
+   "median_percent": -0.79,
+   "min_percent": -1.55,
+   "max_percent": -0.79,
+   "rms_percent": 1.23
+  },
+  "0.75-0.80": {
+   "rows": 2,
+   "mean_percent": -1.15,
+   "median_percent": -0.95,
+   "min_percent": -1.35,
+   "max_percent": -0.95,
+   "rms_percent": 1.17
+  }
+ },
+ "holding_relevant_Mach_range": [
+  0.5086,
+  0.82
+ ],
+ "sources": {
+  "ps_performance_sha256": "2f035280c0d3b1d9b87657484ac059db56439a58fe6af4f2959632e69a76e33d",
+  "ps_csv_sha256": "4ca7836a4f431d5141c98a37ca81300d92ea398089704df63fb956366d784e70"
+ }
+}

@@ -1,0 +1,202 @@
+[
+ {
+  "event_nominal": "WEATHER_VERTICAL_DOMAIN_EXIT",
+  "event_half": "WEATHER_VERTICAL_DOMAIN_EXIT",
+  "event_time_diff_s": 2.0738516468554735e-06,
+  "position_m": 0.01690840582315069,
+  "velocity_mps": 0.00013789660985836588,
+  "apu_kg": 0.0,
+  "CL": 0.0,
+  "B_component": 2.3595992078434547e-06,
+  "B_angle_deg": 0.0001406787966620619,
+  "met": true,
+  "nominal": "PRODUCTION|U_T0720_M0.75_C190_TM0.67_J1|+60|108|ROLLOUT_10S|PINNED_RISE|NOMINAL",
+  "half_step": "HALFSTEP|U_T0720_M0.75_C190_TM0.67_J1|+60|108|ROLLOUT_10S|PINNED_RISE|HALF_STEP_TIGHT",
+  "criteria": {
+   "same_event": true,
+   "event_time_s": 0.01,
+   "position_m": 1.0,
+   "velocity_mps": 0.01
+  }
+ },
+ {
+  "event_nominal": "WEATHER_VERTICAL_DOMAIN_EXIT",
+  "event_half": "WEATHER_VERTICAL_DOMAIN_EXIT",
+  "event_time_diff_s": 5.188412615098059e-07,
+  "position_m": 0.005480578990758682,
+  "velocity_mps": 5.463409572622183e-05,
+  "apu_kg": 0.0,
+  "CL": 0.0,
+  "B_component": 5.327249134601253e-06,
+  "B_angle_deg": 0.0003132013165237326,
+  "met": true,
+  "nominal": "PRODUCTION|U_T0720_M0.75_C190_TM0.67_J1|-60|108|ROLLOUT_10S|PINNED_RISE|NOMINAL",
+  "half_step": "HALFSTEP|U_T0720_M0.75_C190_TM0.67_J1|-60|108|ROLLOUT_10S|PINNED_RISE|HALF_STEP_TIGHT",
+  "criteria": {
+   "same_event": true,
+   "event_time_s": 0.01,
+   "position_m": 1.0,
+   "velocity_mps": 0.01
+  }
+ },
+ {
+  "event_nominal": "WEATHER_VERTICAL_DOMAIN_EXIT",
+  "event_half": "WEATHER_VERTICAL_DOMAIN_EXIT",
+  "event_time_diff_s": -7.047783583402634e-07,
+  "position_m": 0.017809714396885924,
+  "velocity_mps": 4.6396894463419294e-05,
+  "apu_kg": 0.0,
+  "CL": 0.0,
+  "B_component": 5.857333344683191e-06,
+  "B_angle_deg": 0.0003716051344694546,
+  "met": true,
+  "nominal": "PRODUCTION|U_T0720_M0.75_C190_TM0.67_J2|+60|108|ROLLOUT_10S|PINNED_RISE|NOMINAL",
+  "half_step": "HALFSTEP|U_T0720_M0.75_C190_TM0.67_J2|+60|108|ROLLOUT_10S|PINNED_RISE|HALF_STEP_TIGHT",
+  "criteria": {
+   "same_event": true,
+   "event_time_s": 0.01,
+   "position_m": 1.0,
+   "velocity_mps": 0.01
+  }
+ },
+ {
+  "event_nominal": "WEATHER_VERTICAL_DOMAIN_EXIT",
+  "event_half": "WEATHER_VERTICAL_DOMAIN_EXIT",
+  "event_time_diff_s": -1.4841505617368966e-05,
+  "position_m": 0.012543150714013358,
+  "velocity_mps": 1.8606883623487908e-05,
+  "apu_kg": 0.0,
+  "CL": 0.0,
+  "B_component": 3.06436118546749e-06,
+  "B_angle_deg": 2.846444575158776e-05,
+  "met": true,
+  "nominal": "PRODUCTION|U_T0720_M0.75_C190_TM0.67_J2|-60|108|ROLLOUT_10S|PINNED_RISE|NOMINAL",
+  "half_step": "HALFSTEP|U_T0720_M0.75_C190_TM0.67_J2|-60|108|ROLLOUT_10S|PINNED_RISE|HALF_STEP_TIGHT",
+  "criteria": {
+   "same_event": true,
+   "event_time_s": 0.01,
+   "position_m": 1.0,
+   "velocity_mps": 0.01
+  }
+ },
+ {
+  "event_nominal": "WEATHER_VERTICAL_DOMAIN_EXIT",
+  "event_half": "WEATHER_VERTICAL_DOMAIN_EXIT",
+  "event_time_diff_s": 5.379566573537886e-06,
+  "position_m": 0.021356213998104997,
+  "velocity_mps": 7.981150077670562e-05,
+  "apu_kg": 0.0,
+  "CL": 0.0,
+  "B_component": 1.0583695589858055e-05,
+  "B_angle_deg": 0.0006807541496433514,
+  "met": true,
+  "nominal": "PRODUCTION|U_T0600_M0.75_C191_TM0.67_J1|+60|103|ROLLOUT_10S|PINNED_RISE|NOMINAL",
+  "half_step": "HALFSTEP|U_T0600_M0.75_C191_TM0.67_J1|+60|103|ROLLOUT_10S|PINNED_RISE|HALF_STEP_TIGHT",
+  "criteria": {
+   "same_event": true,
+   "event_time_s": 0.01,
+   "position_m": 1.0,
+   "velocity_mps": 0.01
+  }
+ },
+ {
+  "event_nominal": "WEATHER_VERTICAL_DOMAIN_EXIT",
+  "event_half": "WEATHER_VERTICAL_DOMAIN_EXIT",
+  "event_time_diff_s": -3.719218511832878e-06,
+  "position_m": 0.0025843305418817696,
+  "velocity_mps": 7.434772344212128e-05,
+  "apu_kg": 0.0,
+  "CL": 0.0,
+  "B_component": 7.332023068545857e-07,
+  "B_angle_deg": 4.860956324853946e-05,
+  "met": true,
+  "nominal": "PRODUCTION|U_T0600_M0.75_C191_TM0.67_J2|+60|102|ROLLOUT_10S|PINNED_RISE|NOMINAL",
+  "half_step": "HALFSTEP|U_T0600_M0.75_C191_TM0.67_J2|+60|102|ROLLOUT_10S|PINNED_RISE|HALF_STEP_TIGHT",
+  "criteria": {
+   "same_event": true,
+   "event_time_s": 0.01,
+   "position_m": 1.0,
+   "velocity_mps": 0.01
+  }
+ },
+ {
+  "event_nominal": "WEATHER_VERTICAL_DOMAIN_EXIT",
+  "event_half": "WEATHER_VERTICAL_DOMAIN_EXIT",
+  "event_time_diff_s": -1.6571939340792596e-06,
+  "position_m": 0.00021192552322583962,
+  "velocity_mps": 5.1903282001527504e-05,
+  "apu_kg": 0.0,
+  "CL": 0.0,
+  "B_component": 1.0104075073291696e-06,
+  "B_angle_deg": 1.9538657286024102e-05,
+  "met": true,
+  "nominal": "PRODUCTION|U_T0600_M0.75_C192_TM0.67_J1|+60|103|ROLLOUT_10S|PINNED_RISE|NOMINAL",
+  "half_step": "HALFSTEP|U_T0600_M0.75_C192_TM0.67_J1|+60|103|ROLLOUT_10S|PINNED_RISE|HALF_STEP_TIGHT",
+  "criteria": {
+   "same_event": true,
+   "event_time_s": 0.01,
+   "position_m": 1.0,
+   "velocity_mps": 0.01
+  }
+ },
+ {
+  "event_nominal": "WEATHER_VERTICAL_DOMAIN_EXIT",
+  "event_half": "WEATHER_VERTICAL_DOMAIN_EXIT",
+  "event_time_diff_s": 5.311678251018748e-06,
+  "position_m": 0.004696435809209325,
+  "velocity_mps": 2.4282399328458022e-05,
+  "apu_kg": 0.0,
+  "CL": 0.0,
+  "B_component": 4.632422601444364e-06,
+  "B_angle_deg": 0.0002927440204929904,
+  "met": true,
+  "nominal": "PRODUCTION|U_T0600_M0.75_C192_TM0.67_J2|+60|103|ROLLOUT_10S|PINNED_RISE|NOMINAL",
+  "half_step": "HALFSTEP|U_T0600_M0.75_C192_TM0.67_J2|+60|103|ROLLOUT_10S|PINNED_RISE|HALF_STEP_TIGHT",
+  "criteria": {
+   "same_event": true,
+   "event_time_s": 0.01,
+   "position_m": 1.0,
+   "velocity_mps": 0.01
+  }
+ },
+ {
+  "event_nominal": "WEATHER_VERTICAL_DOMAIN_EXIT",
+  "event_half": "WEATHER_VERTICAL_DOMAIN_EXIT",
+  "event_time_diff_s": -1.375967258354649e-05,
+  "position_m": 0.017124324696598678,
+  "velocity_mps": 7.717450745086548e-05,
+  "apu_kg": 0.0,
+  "CL": 0.0,
+  "B_component": 9.56706704968724e-07,
+  "B_angle_deg": 6.177483417630919e-05,
+  "met": true,
+  "nominal": "PRODUCTION|U_T0600_M0.75_C191_TM0.67_J2|-60|106|ROLLOUT_5S|PINNED_RISE|NOMINAL",
+  "half_step": "HALFSTEP|U_T0600_M0.75_C191_TM0.67_J2|-60|106|ROLLOUT_5S|PINNED_RISE|HALF_STEP_TIGHT",
+  "criteria": {
+   "same_event": true,
+   "event_time_s": 0.01,
+   "position_m": 1.0,
+   "velocity_mps": 0.01
+  }
+ },
+ {
+  "event_nominal": "WEATHER_VERTICAL_DOMAIN_EXIT",
+  "event_half": "WEATHER_VERTICAL_DOMAIN_EXIT",
+  "event_time_diff_s": 3.2051430025603622e-06,
+  "position_m": 0.007529543447096443,
+  "velocity_mps": 3.7664585209752094e-05,
+  "apu_kg": 0.0,
+  "CL": 0.0,
+  "B_component": 2.8872781632216515e-07,
+  "B_angle_deg": 7.63615582147402e-06,
+  "met": true,
+  "nominal": "PRODUCTION|U_T0600_M0.75_C191_TM0.67_J2|+60|106|ROLLOUT_15S|PINNED_RISE|NOMINAL",
+  "half_step": "HALFSTEP|U_T0600_M0.75_C191_TM0.67_J2|+60|106|ROLLOUT_15S|PINNED_RISE|HALF_STEP_TIGHT",
+  "criteria": {
+   "same_event": true,
+   "event_time_s": 0.01,
+   "position_m": 1.0,
+   "velocity_mps": 0.01
+  }
+ }
+]
